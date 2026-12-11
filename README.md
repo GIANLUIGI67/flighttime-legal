@@ -23,3 +23,15 @@ All trademarks are the property of their respective owners.
 
 © 2025 *Flight Time* – Innovative Aviation  
 All rights reserved.
+
+## 🎵 Aletheia Music song list
+
+`music/manifest.json` is read by the app (at most once a day, when Aletheia Music is open).
+Songs shipped inside the app are listed too, so the list also sets the order.
+
+To add a song without an app update:
+1. Put the AAC file in `music/` as `NN-song-slug.m4a` (audio copied from the master, never re-encoded).
+2. Add an entry: `id` (file name without `.m4a`), `title`, `file`, `bytes` (exact size) and `sha256` (lowercase).
+3. Commit and push. The app downloads it on Wi-Fi and keeps it only if size and SHA-256 match.
+
+A wrong field makes the app ignore the whole list, so check it before pushing.
