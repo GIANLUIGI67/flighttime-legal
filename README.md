@@ -36,4 +36,4 @@ To add a song without an app update:
 3. Commit and push **the `.m4a` together with the list**, then check that every listed file opens on the live site (a list without its files means every download fails).
    The app downloads new songs only on unmetered (Android) or not expensive and not constrained (iPhone) networks, usually Wi-Fi, and keeps a file only if size and SHA-256 match.
 
-A wrong field makes the app ignore the whole list, so check it before pushing.
+A wrong field makes the app ignore the whole list, so check it before pushing: `python3 music/check_manifest.py` (GitHub runs it on every push to `music/`).

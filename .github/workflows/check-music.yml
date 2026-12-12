@@ -1,0 +1,14 @@
+name: Check Aletheia Music list
+on:
+  push:
+    paths: ["music/**", ".github/workflows/check-music.yml"]
+  pull_request:
+    paths: ["music/**"]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 music/check_manifest.py
