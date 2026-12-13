@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-11",
+ "updated": "2026-12-13",
  "tracks": [
   {
    "id": "01-dont-panic-pay-attention",
@@ -71,6 +71,13 @@
    "file": "10-press-start.m4a",
    "bytes": 7988362,
    "sha256": "2a8efc705ea7aea644c62eb061ab387ae9b3d95130d274ad36103b7197f6b3af"
+  },
+  {
+   "id": "11-prove-it",
+   "title": "Prove It",
+   "file": "11-prove-it.m4a",
+   "bytes": 9858785,
+   "sha256": "6645b155b5535eca880d4b5566453394f7271e4854a3fc08a2ed7bdff954dd45"
   }
  ]
 }
