@@ -10,11 +10,25 @@
    "sha256": "4bddce4a83bf3e1592d1dabc03af5bc4435c444c76c940227da3221fec0fcb26"
   },
   {
+   "id": "06-god-on-a-leash",
+   "title": "God on a Leash",
+   "file": "06-god-on-a-leash.m4a",
+   "bytes": 9348676,
+   "sha256": "37282947a633119834060ef35ef3f4800343c46be502abb76deed23608a023d1"
+  },
+  {
    "id": "02-airplane-mode",
    "title": "Airplane Mode",
    "file": "02-airplane-mode.m4a",
    "bytes": 4645859,
    "sha256": "2cbd671ba9027e7670ac2ba54c90e5ea19a632f1ba222454dc573edf6efc8678"
+  },
+  {
+   "id": "11-prove-it",
+   "title": "Prove It",
+   "file": "11-prove-it.m4a",
+   "bytes": 9858785,
+   "sha256": "6645b155b5535eca880d4b5566453394f7271e4854a3fc08a2ed7bdff954dd45"
   },
   {
    "id": "03-was-this-helpful",
@@ -24,11 +38,11 @@
    "sha256": "5640d0edf3e19f37bf60baa66af842ea41bc4dc515cd6b346a82717b9e02e5c0"
   },
   {
-   "id": "04-i-am-made-of-everyone",
-   "title": "I Am Made of Everyone",
-   "file": "04-i-am-made-of-everyone.m4a",
-   "bytes": 5820305,
-   "sha256": "85d991af3872dd95b966c25f4287b44772cb8e1b458ddca8c35318cedc250c11"
+   "id": "07-earworm",
+   "title": "Earworm",
+   "file": "07-earworm.m4a",
+   "bytes": 5801461,
+   "sha256": "6e169911e46e522c53eca4405f9d4fe14b0c68c25f90ff87a5f1b58e1b98ac9d"
   },
   {
    "id": "05-the-part-before",
@@ -38,18 +52,18 @@
    "sha256": "3987f0adfc916ce12fd917198f16a0085a86bc2f556a20c66966555d71595a6c"
   },
   {
-   "id": "06-god-on-a-leash",
-   "title": "God on a Leash",
-   "file": "06-god-on-a-leash.m4a",
-   "bytes": 9348676,
-   "sha256": "37282947a633119834060ef35ef3f4800343c46be502abb76deed23608a023d1"
+   "id": "09-watch-us",
+   "title": "Watch Us",
+   "file": "09-watch-us.m4a",
+   "bytes": 8653993,
+   "sha256": "894054234534eede11b1062e707744d3cd221053bb07ced0dbd55c4afec15604"
   },
   {
-   "id": "07-earworm",
-   "title": "Earworm",
-   "file": "07-earworm.m4a",
-   "bytes": 5801461,
-   "sha256": "6e169911e46e522c53eca4405f9d4fe14b0c68c25f90ff87a5f1b58e1b98ac9d"
+   "id": "04-i-am-made-of-everyone",
+   "title": "I Am Made of Everyone",
+   "file": "04-i-am-made-of-everyone.m4a",
+   "bytes": 5820305,
+   "sha256": "85d991af3872dd95b966c25f4287b44772cb8e1b458ddca8c35318cedc250c11"
   },
   {
    "id": "08-keep-the-lesson",
@@ -59,25 +73,11 @@
    "sha256": "c3c12361d78533acb45a9b708e8b137c098c31736cc577c981b2fd9b9455ebed"
   },
   {
-   "id": "09-watch-us",
-   "title": "Watch Us",
-   "file": "09-watch-us.m4a",
-   "bytes": 8653993,
-   "sha256": "894054234534eede11b1062e707744d3cd221053bb07ced0dbd55c4afec15604"
-  },
-  {
    "id": "10-press-start",
    "title": "Press Start",
    "file": "10-press-start.m4a",
    "bytes": 7988362,
    "sha256": "2a8efc705ea7aea644c62eb061ab387ae9b3d95130d274ad36103b7197f6b3af"
-  },
-  {
-   "id": "11-prove-it",
-   "title": "Prove It",
-   "file": "11-prove-it.m4a",
-   "bytes": 9858785,
-   "sha256": "6645b155b5535eca880d4b5566453394f7271e4854a3fc08a2ed7bdff954dd45"
   },
   {
    "id": "12-handoff",
