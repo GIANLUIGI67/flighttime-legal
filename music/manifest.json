@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "tracks": [
   {
    "id": "01-dont-panic-pay-attention",
@@ -78,6 +78,13 @@
    "file": "10-press-start.m4a",
    "bytes": 7988362,
    "sha256": "2a8efc705ea7aea644c62eb061ab387ae9b3d95130d274ad36103b7197f6b3af"
+  },
+  {
+   "id": "13-while-its-open",
+   "title": "While It's Open",
+   "file": "13-while-its-open.m4a",
+   "bytes": 8509751,
+   "sha256": "c07aee9201fe55e01bddf66662cd542b5f61ac483348b0cbe07fa8f756fb3bd4"
   },
   {
    "id": "12-handoff",
